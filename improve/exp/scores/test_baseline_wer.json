@@ -1,0 +1,74 @@
+{
+ "perfect_A_oracle_cut": {
+  "cpWER": 0.0,
+  "WER_course": 20.288183159365953,
+  "tcORC": 1.1647125378531575,
+  "WER_fixed": 1.1647125378531575,
+  "attribution": -1.1647125378531575,
+  "ins": 0,
+  "dels": 0,
+  "subs": 0,
+  "ref_words": 90151,
+  "hyp_words": 90151
+ },
+ "perfect_B_window_cut": {
+  "cpWER": 0.017748000576810016,
+  "WER_course": 0.09095850295615135,
+  "tcORC": NaN,
+  "WER_fixed": 0.09095850295615135,
+  "attribution": -0.07321050237934133,
+  "ins": 0,
+  "dels": 16,
+  "subs": 0,
+  "ref_words": 90151,
+  "hyp_words": 90135
+ },
+ "A": {
+  "cpWER": 33.83989084979645,
+  "WER_course": 36.15378642499806,
+  "tcORC": 32.17379729564841,
+  "WER_fixed": 32.17379729564841,
+  "attribution": 1.6660935541480342,
+  "ins": 8027,
+  "dels": 6059,
+  "subs": 16421,
+  "ref_words": 90151,
+  "hyp_words": 92119
+ },
+ "A_oracle": {
+  "cpWER": 54.34326851615623,
+  "WER_course": 58.58725915408593,
+  "tcORC": 53.94615700325011,
+  "WER_fixed": 53.94615700325011,
+  "attribution": 0.3971115129061218,
+  "ins": 23657,
+  "dels": 7227,
+  "subs": 18107,
+  "ref_words": 90151,
+  "hyp_words": 106581
+ },
+ "B": {
+  "cpWER": 75.29034619693626,
+  "WER_course": 27.426207141351732,
+  "tcORC": NaN,
+  "WER_fixed": 27.426207141351732,
+  "attribution": 47.86413905558452,
+  "ins": 12127,
+  "dels": 18097,
+  "subs": 37651,
+  "ref_words": 90151,
+  "hyp_words": 84181
+ },
+ "B_oracle": {
+  "cpWER": 75.54658295526394,
+  "WER_course": 27.426207141351732,
+  "tcORC": NaN,
+  "WER_fixed": 27.426207141351732,
+  "attribution": 48.12037581391221,
+  "ins": 12793,
+  "dels": 18763,
+  "subs": 36550,
+  "ref_words": 90151,
+  "hyp_words": 84181
+ }
+}

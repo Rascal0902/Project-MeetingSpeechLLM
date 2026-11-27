@@ -1,0 +1,14 @@
+{
+ "B_base_return": {
+  "cpWER": 37.13103570675866,
+  "WER_course": 27.426207141351732,
+  "tcORC": NaN,
+  "WER_fixed": 27.426207141351732,
+  "attribution": 9.704828565406928,
+  "ins": 6229,
+  "dels": 12199,
+  "subs": 15046,
+  "ref_words": 90151,
+  "hyp_words": 84181
+ }
+}

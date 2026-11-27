@@ -1,0 +1,14 @@
+{
+ "B_oracle_base_hy0.1": {
+  "cpWER": 39.38281327994143,
+  "WER_course": 27.426207141351732,
+  "tcORC": NaN,
+  "WER_fixed": 27.426207141351732,
+  "attribution": 11.956606138589699,
+  "ins": 6937,
+  "dels": 12907,
+  "subs": 15660,
+  "ref_words": 90151,
+  "hyp_words": 84181
+ }
+}
